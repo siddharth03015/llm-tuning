@@ -1,0 +1,4 @@
+{"instruction": "Explain what an adapter is in the context of LoRA.", "input": "", "output": "An adapter is the small set of extra low-rank matrices LoRA trains and saves, which are added on top of the frozen base model at inference time."}
+{"instruction": "Summarise the following text.", "input": "Poplygo is a free live Q&A and polling tool where an audience joins with a code to ask anonymous questions and vote on polls in real time.", "output": "Poplygo is a free tool for real-time anonymous audience Q&A and live polling."}
+{"instruction": "Rewrite this to be more concise.", "input": "At this point in time we are currently in the process of reviewing your application.", "output": "We are reviewing your application."}
+{"instruction": "Give one reason RAG reduces hallucination.", "input": "", "output": "Because the model is told to answer only from the retrieved passages and to say when the answer is not there."}
